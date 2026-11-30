@@ -66,6 +66,18 @@ To see the available command-line options, run:
 python loglens.py --help
 ```
 
-## Problems and fixes
+## Troubleshooting
 
-If you see a "file not found" error, reinstall Python and try again. If the software complains about the CSV, there might be something wrong with your system. If none of this works, open a public GitHub issue and attach your entire original CSV so the team can investigate. Please do not waste the maintainers' time with problems caused by skipped steps.
+| Problem | What to check |
+| --- | --- |
+| Python command does not work | Check that Python 3.10 or newer is installed. |
+| File not found | Check the file path and make sure you are in the repository root. |
+| CSV format error | Check the required column headers. |
+| Invalid log level | Use `INFO`, `WARN`, or `ERROR` in uppercase. |
+
+## Reporting Issues
+
+If you still have problems, open a GitHub issue and describe the problem.
+If needed, include a small CSV example without any sensitive information. Do not share private or sensitive log files.
+
+For more information, see the [README](../README.md).
