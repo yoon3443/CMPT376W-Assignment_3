@@ -1,6 +1,6 @@
 # LogLens Installation Guide
 
-This guide explains how to set up and run LogLens. It is intended for computing students and new technical interns who are familiar with CSV files and terminal commands.
+This guide explains how to set up and use LogLens for the first time.
 
 ## Requirements
 
@@ -19,7 +19,7 @@ LogLens uses only the Python standard library, so no additional packages are req
 2. Click Code → Download ZIP
 3. Extract the downloaded ZIP file.
 4. Open a terminal.
-5. Navigate to the extracted folder using the `cd` command.
+5. Use the `cd` command to go to the extracted folder.
 
 Make sure you are in the repository root, which is the folder containing `loglens.py`.
 
@@ -56,12 +56,11 @@ Make sure your CSV file contains the following column headers:
 - `timestamp`
 - `level`
 - `message`
-The column names must match exactly. The supported log levels are `INFO`, `WARN`, and `ERROR`.
+Make sure the column names are correct. The supported log levels are `INFO`, `WARN`, and `ERROR`.
 See the [sample CSV file](../data/sample_logs.csv) for an example.
 
 ## Running LogLens with Your Own File
-Use the `--file` argument to specify your CSV file.
-The `--level` argument is optional. If you do not include it, LogLens counts all records.
+Use --file to enter the path to your CSV file. The `--level` argument is optional. If you do not include it, LogLens counts all records.
 To see the available command-line options, run:
 ```bash
 python loglens.py --help
