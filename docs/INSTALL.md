@@ -60,7 +60,11 @@ Make sure the column names are correct. The supported log levels are `INFO`, `WA
 See the [sample CSV file](../data/sample_logs.csv) for an example.
 
 ## Running LogLens with Your Own File
-Use --file to enter the path to your CSV file. The `--level` argument is optional. If you do not include it, LogLens counts all records.
+Use `--file` to enter the path to your CSV file. The `--level` argument is optional. If you do not include it, LogLens counts all records.
+For example, if your file is named `mylog.csv` and is in the repository root, run:
+```bash
+python loglens.py --file mylog.csv --level ERROR
+```
 To see the available command-line options, run:
 ```bash
 python loglens.py --help
